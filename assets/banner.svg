@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280">
+  <rect width="1000" height="280" rx="24" fill="#17283c"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="54" y="84" font-size="46" font-weight="700" fill="#fff5df">Quire Map</text>
+    <text x="56" y="124" font-size="21" fill="#b9d1da">Folded booklet page order</text>
+    <text x="56" y="176" font-size="16" fill="#f3bd83">One sheet. Four page positions.</text>
+    <text x="56" y="224" font-size="14" letter-spacing="3" fill="#8fbbbe">LOIV44 RUST LAB</text>
+    <g fill="#fff5df" stroke="#718691" stroke-width="2">
+      <rect x="538" y="66" width="186" height="144" rx="7"/><rect x="751" y="66" width="186" height="144" rx="7"/>
+    </g>
+    <g stroke="#718691" stroke-dasharray="4 5"><path d="M631 66v144"/><path d="M844 66v144"/></g>
+    <g font-size="40" font-weight="600" fill="#243f52" text-anchor="middle">
+      <text x="584" y="152">8</text><text x="678" y="152">1</text>
+      <text x="797" y="152">2</text><text x="891" y="152">7</text>
+    </g>
+    <g font-size="13" fill="#b9d1da" text-anchor="middle">
+      <text x="631" y="43">FRONT</text><text x="844" y="43">BACK</text>
+      <text x="738" y="241">OUTER SHEET · 8-PAGE SIGNATURE</text>
+    </g>
+  </g>
+</svg>
